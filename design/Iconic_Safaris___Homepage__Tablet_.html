@@ -1,0 +1,639 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iconic Safaris Tours &amp; Travel — Tablet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fda203dc45285480===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#042F1C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E4631',
+        'light-on-primary-container': '#89B398',
+        'light-secondary': '#8A5100',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB05A',
+        'light-on-secondary-container': '#744300',
+        'light-tertiary': '#441D1F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5E3234',
+        'light-on-tertiary-container': '#D79B9C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F2',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F2',
+        'light-surface-dim': '#DDDAD3',
+        'light-surface-bright': '#FDF9F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EC',
+        'light-surface-container': '#F1EDE6',
+        'light-surface-container-high': '#EBE8E1',
+        'light-surface-container-highest': '#E6E2DB',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#DDE4DD',
+        'light-on-surface-variant': '#414943',
+        'light-outline': '#717972',
+        'light-outline-variant': '#C1C8C1',
+        'light-inverse-surface': '#31302C',
+        'light-inverse-on-surface': '#F4F0E9',
+        'light-inverse-primary': '#A5D1B4',
+        'dark-primary': '#A5D1B4',
+        'dark-on-primary': '#0E3724',
+        'dark-primary-container': '#1E4631',
+        'dark-on-primary-container': '#89B398',
+        'dark-secondary': '#FFB86D',
+        'dark-on-secondary': '#492900',
+        'dark-secondary-container': '#945700',
+        'dark-on-secondary-container': '#FFDEC1',
+        'dark-tertiary': '#F6B6B8',
+        'dark-on-tertiary': '#4D2426',
+        'dark-tertiary-container': '#5E3234',
+        'dark-on-tertiary-container': '#D79B9C',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DB',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E6E2DB',
+        'dark-surface-variant': '#414943',
+        'dark-on-surface-variant': '#C1C8C1',
+        'dark-outline': '#8B938C',
+        'dark-outline-variant': '#414943',
+        'dark-inverse-surface': '#E6E2DB',
+        'dark-inverse-on-surface': '#31302C',
+        'dark-inverse-primary': '#3F6750',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Hero + White Island Navbar over Party Vibes Background -->
+    <div id="top" class="relative overflow-hidden border-b border-light-outline-variant">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBaC7o3WynZeViJjLKKgSkBUit3c7Be4jEpFFBFEq523F46AugytJGBKXa2dTXFJ-CEcTBYuk4JpelE9BE0fNlDulvHMKSqTglMYub8BRwzQ7h9b6UY8q-_aeNb1R9UAvc982HW4G_hC7jfW0f93dINupKjbPR6TPMFoLcBuA5vjSDivlIQvdqzs2vW-1f8IYR3ANKDYo8sdE5p8Z4dBGZbZxuqTLmGSrVkiuF_nAyLjBnKiqcHRpvK9kQ" alt="Lively golden-hour outdoor garden party and hangout in Kampala with warm string lights" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="5e84ff6ab36ff58e===../../images/hero_party_vibes.jpg">
+      <div class="absolute inset-0 bg-gradient-to-b from-light-on-surface/70 via-light-on-surface/60 to-light-on-surface/80" aria-hidden="true"></div>
+
+      <!-- White Island Navbar (Tablet 768px) -->
+      <div class="relative z-30 max-w-6xl mx-auto px-6 pt-5">
+        <header class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl px-5 py-3 flex items-center justify-between gap-4">
+          <a href="#top" class="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAG-kRy6jlDlEoXFsb7gR0kh_Qaxf9puJ16sJr_-hKg9fCad4A3TZQWhyfgTQ1MKpiKcrdmZytOHgvjbl8EZ5P_RVxha2aIbnhlfUSGPvOTttgrvhncWWwqScgdfTs17psPlKtwYY1Sm3T6B4ZQf2KkvFAnXtzn9SjXT3NeXCsqq5ui07rG6f5YdgD4734Ava59e5Euvrja1Ac1oJ3dwzhzgcw_0XYumEDVa0Ny49zHrI8U6mq_ZheIZlg" alt="Iconic Safaris Tours &amp; Travel logo" class="w-9 h-9 rounded-full object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="67af6bfbb09c98fb===../../uploads/screenshot-2026-12-05-at-20-19-15-655085.png">
+            <span class="font-headline text-title-md text-light-primary tracking-tight whitespace-nowrap" data-design-text-token="title-md">Iconic Safaris</span>
+          </a>
+
+          <nav aria-label="Primary" class="flex items-center gap-6">
+            <a href="#events" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="body-md">Events</a>
+            <a href="#trips" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="body-md">Trips</a>
+            <a href="#booking-form" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change whitespace-nowrap" data-design-text-token="body-md">Book a Spot</a>
+          </nav>
+
+          <div class="flex items-center shrink-0">
+            <!-- COMPONENT: button-primary -->
+            <a href="#booking-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-6 py-3 rounded font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-surface-container-lowest">
+              <span data-design-text-token="label-lg">Book a Spot</span>
+            </a>
+          </div>
+        </header>
+      </div>
+
+      <!-- Hero Content (Centered) -->
+      <section class="relative z-10 max-w-6xl mx-auto px-6 py-16">
+        <div class="max-w-2xl mx-auto text-center flex flex-col items-center gap-6">
+          <div class="flex flex-col items-center gap-4">
+            <span class="font-label text-label-sm text-light-on-primary uppercase tracking-wider" data-design-text-token="label-sm">
+              Kampala &amp; Beyond · Tours &amp; Travel
+            </span>
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-primary text-balance">
+              Short road trips, weekend hangouts, and seasonal parties.
+            </h1>
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary/90 max-w-prose mx-auto text-pretty">
+              We are a Ugandan travel and event crew putting together day trips, friendly matches, and seasonal linkups like Boxing Day Bonanza and Mada Madness—with clean transport and straightforward plans.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+            <!-- COMPONENT: button-primary -->
+            <a href="#booking-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-6 py-3 rounded font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-on-surface">
+              <span data-design-text-token="label-lg">Book a Spot</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="../events-trips/UpcomingEventsAndTrips.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-6 py-3 rounded font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-on-surface">
+              <span data-design-text-token="label-lg">See Upcoming Events</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <main class="flex-1">
+
+      <!-- Featured Events Block: Boxing Day Bonanza & Mada Madness -->
+      <section id="events" class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-6 py-14 flex flex-col gap-8">
+          <div class="flex flex-col gap-3 border-b border-light-outline-variant pb-5">
+            <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Featured Seasonal Events</span>
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Boxing Day Bonanza &amp; Mada Madness
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              Two of our staple gatherings. Pick an event below to pre-fill your inquiry and hold your spot.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-6 items-stretch">
+            <!-- Event 1: Boxing Day Bonanza -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col justify-between h-full">
+              <div class="flex flex-col">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDluas6X94jy83NUefZDzzHb1xlESHtmW2yV1bQBorOFYQ1-MA3WxjvY0Qzwh0S7nNF40CAf1CatSuH_U8WiBZpAMGN70g8_-zZ6qHSo32EuLFtu6w5hBejW0YOLfsMES7z1iB5g4G0HwsyKK6ZzD5T_lHFEnSgdUM74zj58jk_MQ5cVLCkEhBtWl-GMPGUzqCpSPCMMGwSCIs-sLGznKazSAFO6U3l3eC9rgaubjagvZ0fA40blDhWUbk" alt="Sunny lakeside daytime hangout in Entebbe with wooden tables under green trees" class="w-full aspect-video object-cover border-b border-light-outline-variant" data-stitch-original-src="0f16b133af8b6414===../../images/event_boxing_day.jpg">
+                <div class="p-5 flex flex-col gap-4">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Dec 26 · Daytime</span>
+                    <span class="bg-light-surface-container text-light-on-surface-variant px-2.5 py-1 rounded-full font-mono text-mono-sm whitespace-nowrap" data-design-text-token="mono-sm">Entebbe</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Boxing Day Bonanza</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    A full-day lakeside hangout with good music, Nyama Choma, cold drinks, and group games. Return shuttle pickups run from Kampala CBD and Ntinda.
+                  </p>
+                  <dl class="grid grid-cols-2 gap-3 pt-2 border-t border-light-outline-variant">
+                    <div class="flex flex-col gap-0.5">
+                      <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Departure</dt>
+                      <dd class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">9:30 AM Kampala</dd>
+                    </div>
+                    <div class="flex flex-col gap-0.5">
+                      <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Vibe</dt>
+                      <dd class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Lakeside &amp; Games</dd>
+                    </div>
+                  </dl>
+                  <div class="pt-3 border-t border-light-outline-variant flex flex-col gap-2">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Fees</span>
+                    <dl class="grid grid-cols-1 gap-2">
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Standard</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 50,000</dd>
+                      </div>
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Early</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 35,000</dd>
+                      </div>
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Couples</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 85,000</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </div>
+              </div>
+              <footer class="px-5 py-4 bg-light-surface-container-low border-t border-light-outline-variant flex flex-col gap-2.5">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Group tables &amp; solo passes</span>
+                <button type="button" data-prefill-event="Boxing Day Bonanza" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-4 py-2.5 rounded font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span data-design-text-token="label-lg">Inquire for Boxing Day</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Event 2: Mada Madness -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col justify-between h-full">
+              <div class="flex flex-col">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFKhoMYbYxvMv89rARUe7nX7NGqUSfDMVxvqF7HcnzMx_Qyggpbps7veWWrfLA7b_6GQ49x9jW3KTWNj5VioObZkc5nw33PDxQuPd8nhV_PJ7Jdtx4rNORgSZWzkF-3HJ6cmhZ8oV_mqC1IZKMNXknHZhzJn20xE1rNmXtb91-e5VvaF1zZDu_BR0UuPCAhqcfkxfrtY2SEGeoSQx6sqx4amRi_4_EuIwyAswcnsbOqnKnou7aMUYl3rMX" alt="Evening open-air courtyard party in Kampala lit with warm amber string lights" class="w-full aspect-video object-cover border-b border-light-outline-variant" data-stitch-original-src="83011a0a4c825b66===../../images/event_mada_madness.jpg">
+                <div class="p-5 flex flex-col gap-4">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Seasonal · Evening</span>
+                    <span class="bg-light-surface-container text-light-on-surface-variant px-2.5 py-1 rounded-full font-mono text-mono-sm whitespace-nowrap" data-design-text-token="mono-sm">Kampala</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Mada Madness</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    An open-air courtyard session built around live DJ sets, friendly banter, and a relaxed crowd. Show up early for warm food and stay till late.
+                  </p>
+                  <dl class="grid grid-cols-2 gap-3 pt-2 border-t border-light-outline-variant">
+                    <div class="flex flex-col gap-0.5">
+                      <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Gates Open</dt>
+                      <dd class="font-body text-body-sm text-light-on-surface tabular-nums" data-design-text-token="body-sm">4:00 PM till late</dd>
+                    </div>
+                    <div class="flex flex-col gap-0.5">
+                      <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Vibe</dt>
+                      <dd class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">Courtyard · DJs</dd>
+                    </div>
+                  </dl>
+                  <div class="pt-3 border-t border-light-outline-variant flex flex-col gap-2">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Fees</span>
+                    <dl class="grid grid-cols-1 gap-2">
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Standard</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 40,000</dd>
+                      </div>
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Early</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 25,000</dd>
+                      </div>
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Couples</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 70,000</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </div>
+              </div>
+              <footer class="px-5 py-4 bg-light-surface-container-low border-t border-light-outline-variant flex flex-col gap-2.5">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Early list &amp; crew bookings</span>
+                <button type="button" data-prefill-event="Mada Madness" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-4 py-2.5 rounded font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span data-design-text-token="label-lg">Inquire for Mada Madness</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 Clean Cards: What We Run (3-column Portrait Grid on Tablet) -->
+      <section id="trips" class="border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-6 py-14 flex flex-col gap-8">
+          <div class="flex items-end justify-between gap-6">
+            <div class="flex flex-col gap-2 max-w-lg">
+              <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                Three ways to link up with the crew
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Short trips, seasonal hangouts, and custom group outings across Uganda.
+              </p>
+            </div>
+            <a href="../events-trips/UpcomingEventsAndTrips.html" class="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-6 py-3 rounded-full font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change shrink-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-surface">
+              <span data-design-text-token="label-lg">View All</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 items-stretch">
+            <!-- Card 1: Parties & Hangouts -->
+            <!-- COMPONENT: card-interactive -->
+            <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-prefill-event="Parties &amp; Hangouts" class="group relative aspect-[3/4] w-full rounded-xl overflow-hidden border border-light-outline-variant text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-surface">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIIalLJ4_qIL_CDw4fbHX0mpQ1ImO6mrAfBPYTRiMh6g8rSFWmR3fhMwE184tI2HGGZVIHvnes10BG9RcKASrDSNo17RzdicMebHxFA7ldbXiiZX_Vm43-UCegqRPdRVdY9fMveOqJmqY-7DJxlU6som9jQYwRYSdKv9Nbh_PxkgdzM_T-0l8Xx2VfgC_Hf4fTwgbCE6rTpUxYU1d1sgj2lJT7RPUrmkWSYEadwhKhf_hzALUCII6JIs7LCqbE" alt="Friends laughing and sharing drinks at an outdoor Kampala garden hangout" class="absolute inset-0 w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="c81edfa1b7491d09===../../images/card_parties_hangouts.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-light-on-surface/85 via-light-on-surface/25 to-transparent" aria-hidden="true"></div>
+              <div class="relative h-full p-4 flex items-end justify-between gap-2">
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Parties &amp; Hangouts</h3>
+                  <p class="font-body text-body-sm text-light-on-primary/90" data-design-text-token="body-sm">Kampala &amp; Entebbe</p>
+                </div>
+                <span class="w-8 h-8 rounded-full bg-light-surface/20 border border-light-on-primary/40 flex items-center justify-center text-light-on-primary shrink-0 transition-colors duration-state-change group-hover:bg-light-primary group-hover:border-light-primary">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </button>
+
+            <!-- Card 2: Short Road & Day Trips -->
+            <!-- COMPONENT: card-interactive -->
+            <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-prefill-event="Short Road / Day Trip" class="group relative aspect-[3/4] w-full rounded-xl overflow-hidden border border-light-outline-variant text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-surface">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAN_CPbEKo2NQs15MMFHq4J6nIlr40ec_avCaGCFG1IKhyaUUPaPZaM14sK9hSBKun_D6-HAb8zOXPlhFGvDpATwk9Fgj06xvMClFRJ5-IFU-vhWhXDdUi0abFHv6lnDGES1ynwHyRmJoiPsLvD8Twul3yuEef6FgeGjeog5gOq7zvT_JHacsecB06_IjqauRL-wZhmOKi6OSCBhsCOt3w9y841zeVr06WKyZaPitSYA4_DOz6HEytt" alt="Scenic green Ugandan road overlooking the Nile river near Jinja" class="absolute inset-0 w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="382682a62894458a===../../images/card_day_trips.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-light-on-surface/85 via-light-on-surface/25 to-transparent" aria-hidden="true"></div>
+              <div class="relative h-full p-4 flex items-end justify-between gap-2">
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Short Road &amp; Day Trips</h3>
+                  <p class="font-body text-body-sm text-light-on-primary/90" data-design-text-token="body-sm">Jinja, Mabira &amp; Mburo</p>
+                </div>
+                <span class="w-8 h-8 rounded-full bg-light-surface/20 border border-light-on-primary/40 flex items-center justify-center text-light-on-primary shrink-0 transition-colors duration-state-change group-hover:bg-light-primary group-hover:border-light-primary">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </button>
+
+            <!-- Card 3: Group & Custom Linkups -->
+            <!-- COMPONENT: card-interactive -->
+            <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-prefill-event="Group &amp; Custom Linkup" class="group relative aspect-[3/4] w-full rounded-xl overflow-hidden border border-light-outline-variant text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-surface">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQGhLfK6wK6i4WY4F88f-Vaa0aSZ2DKUbKy8wxxqUs8IcwolIrODpsW95wTc44m2Bi2K8Ei6DbvmUtUKHX2TfjVI1QMaBw5HvtdlBepXPpfTbXMSEC7mSE2r1q93rmVpeNIS_rKkKKDZ3RQBn11pOgQs5suL0wbcbH8G4A1iGFupnGPz8Jf5SoARFg9QZDKayrjY6EQBVHTvXr5AO3odbrmSCu0e7maIOXeDLJWmll04u1778CouweFQ8T" alt="Group of Ugandan friends enjoying an outdoor weekend retreat on green grass" class="absolute inset-0 w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="eefd7c7c791fbf43===../../images/card_group_linkups.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-light-on-surface/85 via-light-on-surface/25 to-transparent" aria-hidden="true"></div>
+              <div class="relative h-full p-4 flex items-end justify-between gap-2">
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Group &amp; Custom Linkups</h3>
+                  <p class="font-body text-body-sm text-light-on-primary/90" data-design-text-token="body-sm">Birthdays &amp; retreats</p>
+                </div>
+                <span class="w-8 h-8 rounded-full bg-light-surface/20 border border-light-on-primary/40 flex items-center justify-center text-light-on-primary shrink-0 transition-colors duration-state-change group-hover:bg-light-primary group-hover:border-light-primary">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking Inquiry Form (No Payment Checkout) -->
+      <section id="booking-form" class="bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-6 py-14 flex flex-col gap-8">
+
+          <!-- Header & Direct Contact Strip -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+            <div class="md:col-span-7 flex flex-col gap-2">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">No Online Checkout Required</span>
+              <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                Book a spot or ask about a trip
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Send your details here and someone from the crew will reply on WhatsApp or give you a call to confirm availability and pickup points.
+              </p>
+            </div>
+
+            <div class="md:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5 flex flex-col gap-4">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Direct Contact</h3>
+
+              <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-[20px] text-light-primary mt-0.5" aria-hidden="true">call</span>
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Phone &amp; WhatsApp</span>
+                  <div class="flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-mono-sm text-light-on-surface tabular-nums">
+                    <a href="tel:0744223167" class="hover:text-light-primary underline decoration-light-outline-variant underline-offset-4" data-design-text-token="mono-sm">0744 223 167</a>
+                    <span class="text-light-outline" aria-hidden="true">/</span>
+                    <a href="tel:0748487979" class="hover:text-light-primary underline decoration-light-outline-variant underline-offset-4" data-design-text-token="mono-sm">0748 487 979</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3 pt-3 border-t border-light-outline-variant">
+                <span class="material-symbols-outlined text-[20px] text-light-primary mt-0.5" aria-hidden="true">alternate_email</span>
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Instagram &amp; Socials</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">@wefoundurhappinesstravel</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Card -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6">
+            <form id="inquiry-form" class="flex flex-col gap-5" novalidate>
+              <div class="grid grid-cols-2 gap-5">
+                <!-- Full Name -->
+                <!-- COMPONENT: input-field-text -->
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Full Name</span>
+                  <input id="field-name" name="fullName" type="text" required placeholder="e.g. Sarah Namukasa" class="w-full bg-light-surface text-light-on-surface placeholder:text-light-outline border border-light-outline-variant rounded px-4 py-3 font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change">
+                </label>
+
+                <!-- Phone / WhatsApp -->
+                <!-- COMPONENT: input-field-icon -->
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Phone / WhatsApp</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">call</span>
+                    <input id="field-phone" name="phone" type="tel" required inputmode="tel" placeholder="0744 223 167" class="w-full bg-light-surface text-light-on-surface placeholder:text-light-outline border border-light-outline-variant rounded pl-10 pr-4 py-3 font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change">
+                  </div>
+                </label>
+              </div>
+
+              <div class="grid grid-cols-2 gap-5">
+                <!-- Event or Trip Type -->
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Event or Trip Type</span>
+                  <select id="field-event-type" name="eventType" class="w-full bg-light-surface text-light-on-surface border border-light-outline-variant rounded px-4 py-3 font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change">
+                    <option value="Boxing Day Bonanza">Boxing Day Bonanza</option>
+                    <option value="Mada Madness">Mada Madness</option>
+                    <option value="Parties &amp; Hangouts">Parties &amp; Hangouts</option>
+                    <option value="Short Road / Day Trip">Short Road &amp; Day Trip</option>
+                    <option value="Group &amp; Custom Linkup">Group &amp; Custom Linkup</option>
+                  </select>
+                </label>
+
+                <!-- Number of People -->
+                <label class="flex flex-col gap-1.5">
+                  <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Number of People</span>
+                  <input id="field-people" name="people" type="number" min="1" max="100" value="2" required class="w-full bg-light-surface text-light-on-surface border border-light-outline-variant rounded px-4 py-3 font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change">
+                </label>
+              </div>
+
+              <!-- Notes / Pickup Location -->
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Notes / Pickup Location</span>
+                <textarea id="field-notes" name="notes" rows="3" placeholder="Preferred pickup spot (e.g. Kampala CBD, Ntinda, Acacia) or any questions for the crew." class="w-full bg-light-surface text-light-on-surface placeholder:text-light-outline border border-light-outline-variant rounded px-4 py-3 font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none transition-colors duration-state-change"></textarea>
+              </label>
+
+              <div id="form-error" class="hidden bg-light-error-container text-light-on-error-container px-4 py-3 rounded font-body text-body-sm" role="alert">
+                Please enter your full name and phone or WhatsApp number so we can reach you.
+              </div>
+
+              <div class="flex items-center justify-between gap-4 pt-2">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  We confirm spots directly via WhatsApp or call.
+                </span>
+                <!-- COMPONENT: button-with-icon -->
+                <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-6 py-3 rounded font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-surface-container-lowest">
+                  <span data-design-text-token="label-lg">Send Inquiry</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Simple Submit Confirmation State -->
+            <div id="form-confirmation" class="hidden flex-col gap-5 py-4" role="status" aria-live="polite">
+              <div class="flex items-center gap-3 text-light-primary">
+                <span class="material-symbols-outlined text-[28px]" aria-hidden="true">check_circle</span>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Inquiry received</h3>
+              </div>
+              <p id="confirmation-summary" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Thanks! We have your inquiry and will message you on WhatsApp shortly.
+              </p>
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-4 flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Need an immediate reply?</span>
+                <span class="font-mono text-mono-sm text-light-on-surface" data-design-text-token="mono-sm">Call or WhatsApp 0744 223 167 / 0748 487 979</span>
+              </div>
+              <div>
+                <button id="reset-form-btn" type="button" class="inline-flex items-center justify-center bg-transparent text-light-on-surface border border-light-outline px-5 py-2.5 rounded font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Send another inquiry</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Clean Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col gap-5">
+        <div class="flex items-center justify-between gap-4">
+          <div class="flex flex-col gap-1">
+            <span class="font-headline text-title-lg text-light-primary" data-design-text-token="title-lg">Iconic Safaris Tours &amp; Travel</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Short trips, hangouts, friendly matches &amp; seasonal events in Uganda</span>
+          </div>
+          <div class="font-body text-body-sm text-light-on-surface-variant shrink-0">
+            <span class="border border-light-outline-variant rounded px-2.5 py-1 whitespace-nowrap" data-design-text-token="body-sm">Prototype Concept</span>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-2 font-mono text-mono-sm text-light-on-surface-variant pt-4 border-t border-light-outline-variant">
+          <span data-design-text-token="mono-sm">0744 223 167 / 0748 487 979</span>
+          <span data-design-text-token="mono-sm">@wefoundurhappinesstravel</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var form = document.getElementById('inquiry-form');
+      var confirmation = document.getElementById('form-confirmation');
+      var confirmationSummary = document.getElementById('confirmation-summary');
+      var formError = document.getElementById('form-error');
+      var resetBtn = document.getElementById('reset-form-btn');
+      var eventSelect = document.getElementById('field-event-type');
+      var nameInput = document.getElementById('field-name');
+      var phoneInput = document.getElementById('field-phone');
+      var peopleInput = document.getElementById('field-people');
+
+      var triggers = document.querySelectorAll('[data-prefill-event]');
+      for (var i = 0; i < triggers.length; i++) {
+        triggers[i].addEventListener('click', function () {
+          var chosen = this.getAttribute('data-prefill-event');
+          if (eventSelect && chosen) {
+            eventSelect.value = chosen;
+          }
+          if (confirmation && !confirmation.classList.contains('hidden')) {
+            confirmation.classList.add('hidden');
+            confirmation.classList.remove('flex');
+            form.classList.remove('hidden');
+          }
+          var target = document.getElementById('booking-form');
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+          if (nameInput) {
+            setTimeout(function () { nameInput.focus(); }, 250);
+          }
+        });
+      }
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var nameVal = nameInput ? nameInput.value.trim() : '';
+          var phoneVal = phoneInput ? phoneInput.value.trim() : '';
+          var eventVal = eventSelect ? eventSelect.value : 'your trip';
+          var peopleVal = peopleInput ? peopleInput.value : '1';
+
+          if (!nameVal || !phoneVal) {
+            if (formError) formError.classList.remove('hidden');
+            return;
+          }
+
+          if (formError) formError.classList.add('hidden');
+          if (confirmationSummary) {
+            confirmationSummary.textContent =
+              'Thanks, ' + nameVal + '. We have noted your inquiry for ' + eventVal +
+              ' (' + peopleVal + (peopleVal === '1' ? ' person' : ' people') +
+              ') and will reach out on ' + phoneVal + ' with pickup and confirmation details.';
+          }
+          form.classList.add('hidden');
+          if (confirmation) {
+            confirmation.classList.remove('hidden');
+            confirmation.classList.add('flex');
+          }
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          if (form) form.reset();
+          if (confirmation) {
+            confirmation.classList.add('hidden');
+            confirmation.classList.remove('flex');
+          }
+          if (form) form.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

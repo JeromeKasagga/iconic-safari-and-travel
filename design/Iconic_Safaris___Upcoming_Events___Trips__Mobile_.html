@@ -1,0 +1,640 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upcoming Events &amp; Trips — Iconic Safaris (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fda203dc45285480===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#042F1C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E4631',
+        'light-on-primary-container': '#89B398',
+        'light-secondary': '#8A5100',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB05A',
+        'light-on-secondary-container': '#744300',
+        'light-tertiary': '#441D1F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5E3234',
+        'light-on-tertiary-container': '#D79B9C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F2',
+        'light-on-background': '#1C1C18',
+        'light-surface': '#FDF9F2',
+        'light-surface-dim': '#DDDAD3',
+        'light-surface-bright': '#FDF9F2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EC',
+        'light-surface-container': '#F1EDE6',
+        'light-surface-container-high': '#EBE8E1',
+        'light-surface-container-highest': '#E6E2DB',
+        'light-on-surface': '#1C1C18',
+        'light-surface-variant': '#DDE4DD',
+        'light-on-surface-variant': '#414943',
+        'light-outline': '#717972',
+        'light-outline-variant': '#C1C8C1',
+        'light-inverse-surface': '#31302C',
+        'light-inverse-on-surface': '#F4F0E9',
+        'light-inverse-primary': '#A5D1B4',
+        'dark-primary': '#A5D1B4',
+        'dark-on-primary': '#0E3724',
+        'dark-primary-container': '#1E4631',
+        'dark-on-primary-container': '#89B398',
+        'dark-secondary': '#FFB86D',
+        'dark-on-secondary': '#492900',
+        'dark-secondary-container': '#945700',
+        'dark-on-secondary-container': '#FFDEC1',
+        'dark-tertiary': '#F6B6B8',
+        'dark-on-tertiary': '#4D2426',
+        'dark-tertiary-container': '#5E3234',
+        'dark-on-tertiary-container': '#D79B9C',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141310',
+        'dark-on-background': '#E6E2DB',
+        'dark-surface': '#141310',
+        'dark-surface-dim': '#141310',
+        'dark-surface-bright': '#3A3935',
+        'dark-surface-container-lowest': '#0F0E0B',
+        'dark-surface-container-low': '#1C1C18',
+        'dark-surface-container': '#20201C',
+        'dark-surface-container-high': '#2B2A26',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E6E2DB',
+        'dark-surface-variant': '#414943',
+        'dark-on-surface-variant': '#C1C8C1',
+        'dark-outline': '#8B938C',
+        'dark-outline-variant': '#414943',
+        'dark-inverse-surface': '#E6E2DB',
+        'dark-inverse-on-surface': '#31302C',
+        'dark-inverse-primary': '#3F6750',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- White Island Navbar (Mobile 390px) -->
+    <div class="bg-light-surface-container-low border-b border-light-outline-variant py-3">
+      <div class="max-w-6xl mx-auto px-4">
+        <header class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl px-4 py-3 flex flex-col gap-3">
+          <div class="flex items-center justify-between gap-3">
+            <a href="../homepage-mobile/IconicSafarisHomepageMobile.html" class="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAG-kRy6jlDlEoXFsb7gR0kh_Qaxf9puJ16sJr_-hKg9fCad4A3TZQWhyfgTQ1MKpiKcrdmZytOHgvjbl8EZ5P_RVxha2aIbnhlfUSGPvOTttgrvhncWWwqScgdfTs17psPlKtwYY1Sm3T6B4ZQf2KkvFAnXtzn9SjXT3NeXCsqq5ui07rG6f5YdgD4734Ava59e5Euvrja1Ac1oJ3dwzhzgcw_0XYumEDVa0Ny49zHrI8U6mq_ZheIZlg" alt="Iconic Safaris Tours &amp; Travel logo" class="w-8 h-8 rounded-full object-cover shrink-0 border border-light-outline-variant" data-stitch-original-src="67af6bfbb09c98fb===../../uploads/screenshot-2026-12-05-at-20-19-15-655085.png">
+              <span class="font-headline text-title-md text-light-primary tracking-tight whitespace-nowrap" data-design-text-token="title-md">Iconic Safaris</span>
+            </a>
+
+            <div class="flex items-center gap-2 shrink-0">
+              <!-- COMPONENT: button-primary -->
+              <a href="#quick-inquiry" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-6 py-3 rounded font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 focus-visible:ring-offset-light-surface-container-lowest">
+                <span data-design-text-token="label-lg">Book a Spot</span>
+              </a>
+
+              <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" class="w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface flex items-center justify-center hover:bg-light-surface-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span id="mobile-menu-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+              </button>
+            </div>
+          </div>
+
+          <nav id="mobile-nav-drawer" aria-label="Primary" class="hidden flex-col gap-1 pt-2 border-t border-light-outline-variant">
+            <a href="#featured-events" class="mobile-nav-link py-2 px-2 rounded font-body text-body-md text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change" data-design-text-token="body-md">Events</a>
+            <a href="#upcoming-trips" class="mobile-nav-link py-2 px-2 rounded font-body text-body-md text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change" data-design-text-token="body-md">Trips</a>
+            <a href="#quick-inquiry" class="mobile-nav-link py-2 px-2 rounded font-body text-body-md text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change" data-design-text-token="body-md">Book a Spot</a>
+          </nav>
+        </header>
+      </div>
+    </div>
+
+    <main class="flex-1">
+
+      <!-- Page Header & Filter Bar -->
+      <section class="border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col gap-5">
+          <div class="flex flex-col gap-2.5">
+            <a href="../homepage-mobile/IconicSafarisHomepageMobile.html" class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface-variant hover:text-light-primary w-fit">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+              <span data-design-text-token="label-sm">Back to Homepage</span>
+            </a>
+            <h1 class="font-display text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">
+              Upcoming Events &amp; Trips
+            </h1>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Full schedule of our seasonal parties, short road trips, and weekend hangouts—with clear fees, pickup points, and open spots.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter upcoming events and trips">
+            <button type="button" data-filter="all" aria-pressed="true" class="filter-btn bg-light-primary text-light-on-primary px-3.5 py-2 rounded font-label text-label-lg transition-colors duration-state-change">All</button>
+            <button type="button" data-filter="event" aria-pressed="false" class="filter-btn bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-3.5 py-2 rounded font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">Seasonal Events</button>
+            <button type="button" data-filter="trip" aria-pressed="false" class="filter-btn bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-3.5 py-2 rounded font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">Road &amp; Day Trips</button>
+            <button type="button" data-filter="hangout" aria-pressed="false" class="filter-btn bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-3.5 py-2 rounded font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">Hangouts &amp; Matches</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Seasonal Events with Fees (Standard, Early, Couples) -->
+      <section id="featured-events" class="bg-light-surface-container-low border-b border-light-outline-variant" data-section-category="event">
+        <div class="max-w-6xl mx-auto px-4 py-10 flex flex-col gap-6">
+          <div class="flex flex-col gap-2 border-b border-light-outline-variant pb-4">
+            <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Featured Seasonal Events</span>
+            <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">
+              Boxing Day Bonanza &amp; Mada Madness
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 gap-6 items-stretch">
+            <!-- Boxing Day Bonanza -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-category="event" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col justify-between h-full">
+              <div class="flex flex-col">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDluas6X94jy83NUefZDzzHb1xlESHtmW2yV1bQBorOFYQ1-MA3WxjvY0Qzwh0S7nNF40CAf1CatSuH_U8WiBZpAMGN70g8_-zZ6qHSo32EuLFtu6w5hBejW0YOLfsMES7z1iB5g4G0HwsyKK6ZzD5T_lHFEnSgdUM74zj58jk_MQ5cVLCkEhBtWl-GMPGUzqCpSPCMMGwSCIs-sLGznKazSAFO6U3l3eC9rgaubjagvZ0fA40blDhWUbk" alt="Sunny lakeside daytime hangout in Entebbe with wooden tables under green trees" class="w-full aspect-video object-cover border-b border-light-outline-variant" data-stitch-original-src="0f16b133af8b6414===../../images/event_boxing_day.jpg">
+                <div class="p-5 flex flex-col gap-4">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Dec 26 · 9:30 AM</span>
+                    <span class="bg-light-surface-container text-light-on-surface-variant px-2.5 py-1 rounded-full font-mono text-mono-sm whitespace-nowrap" data-design-text-token="mono-sm">Entebbe</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Boxing Day Bonanza</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Full-day lakeside gathering with Nyama Choma, DJ sets, board games, and beach volleyball. Return shuttles depart Kampala CBD and Ntinda.
+                  </p>
+
+                  <!-- Fees Part: Standard, Early, Couples -->
+                  <div class="pt-3 border-t border-light-outline-variant flex flex-col gap-2">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Fees</span>
+                    <dl class="grid grid-cols-1 gap-2">
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Standard</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 50,000</dd>
+                      </div>
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Early</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 35,000</dd>
+                      </div>
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Couples</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 85,000</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </div>
+              </div>
+              <footer class="px-5 py-4 bg-light-surface-container-low border-t border-light-outline-variant flex flex-col gap-2.5">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Includes entry &amp; games</span>
+                <button type="button" data-prefill-event="Boxing Day Bonanza" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-4 py-2.5 rounded font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Inquire for Boxing Day</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Mada Madness -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-item-category="event" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col justify-between h-full">
+              <div class="flex flex-col">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFKhoMYbYxvMv89rARUe7nX7NGqUSfDMVxvqF7HcnzMx_Qyggpbps7veWWrfLA7b_6GQ49x9jW3KTWNj5VioObZkc5nw33PDxQuPd8nhV_PJ7Jdtx4rNORgSZWzkF-3HJ6cmhZ8oV_mqC1IZKMNXknHZhzJn20xE1rNmXtb91-e5VvaF1zZDu_BR0UuPCAhqcfkxfrtY2SEGeoSQx6sqx4amRi_4_EuIwyAswcnsbOqnKnou7aMUYl3rMX" alt="Evening open-air courtyard party in Kampala lit with warm amber string lights" class="w-full aspect-video object-cover border-b border-light-outline-variant" data-stitch-original-src="83011a0a4c825b66===../../images/event_mada_madness.jpg">
+                <div class="p-5 flex flex-col gap-4">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Seasonal · 4:00 PM</span>
+                    <span class="bg-light-surface-container text-light-on-surface-variant px-2.5 py-1 rounded-full font-mono text-mono-sm whitespace-nowrap shrink-0" data-design-text-token="mono-sm">Kampala</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Mada Madness</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Open-air courtyard party with curated DJ sets, grill platters, and an easygoing crowd. Gates open at 4:00 PM; early passes hold priority entry.
+                  </p>
+
+                  <!-- Fees Part: Standard, Early, Couples -->
+                  <div class="pt-3 border-t border-light-outline-variant flex flex-col gap-2">
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Fees</span>
+                    <dl class="grid grid-cols-1 gap-2">
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Standard</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 40,000</dd>
+                      </div>
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Early</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 25,000</dd>
+                      </div>
+                      <div class="bg-light-surface-container-low border border-light-outline-variant rounded px-3 py-2 flex items-center justify-between gap-2">
+                        <dt class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Couples</dt>
+                        <dd class="font-mono text-mono-sm text-light-on-surface tabular-nums whitespace-nowrap" data-design-text-token="mono-sm">UGX 70,000</dd>
+                      </div>
+                    </dl>
+                  </div>
+                </div>
+              </div>
+              <footer class="px-5 py-4 bg-light-surface-container-low border-t border-light-outline-variant flex flex-col gap-2.5">
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Early list &amp; crew tables</span>
+                <button type="button" data-prefill-event="Mada Madness" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-4 py-2.5 rounded font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Inquire for Mada Madness</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Upcoming Road Trips, Day Runs & Friendly Matches (Horizontal X-Axis Scroll on Mobile) -->
+      <section id="upcoming-trips" class="border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-6xl mx-auto px-4 py-10 flex flex-col gap-6">
+          <div class="flex flex-col gap-4">
+            <div class="flex flex-col gap-1.5">
+              <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">
+                Short Road Trips &amp; Friendly Hangouts
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Weekend runs, forest hikes, and friendly matches across Uganda. Swipe sideways to browse.
+              </p>
+            </div>
+            <a href="#quick-inquiry" class="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-6 py-3 rounded-full font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change w-fit whitespace-nowrap">
+              <span data-design-text-token="label-lg">View More</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-4">
+            <!-- Card 1: Jinja Nile Day Trip -->
+            <article data-item-category="trip" class="shrink-0 w-72 snap-start self-stretch bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-4 flex flex-col justify-between gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1PXpDbfUJC1KkAE0XWY3QfyQ_SlKZUCS-7qMybkJpHIjM1thIjEcQZhjiKk7q-rGaWXAcGViOQ0rwRZDHbyjgkrRDY_ADZvKWP_MS6_hW6KyIR1pEAI-eMW9InzNVD7HR3fF3S9yexlllsnxo1QOmvXY8Cg-X8GxAtoqXYwuEADROBr26QWhNIGqB4UcMLE5sTCLAAKcZOCvSa595iutd9IyUx6QFtbbg_vE-UaBvr2-POaX8X7Ckrg" alt="Nile river in Jinja Uganda with lush green banks" class="w-full aspect-[16/10] object-cover rounded-lg" data-stitch-original-src="5672df7b1da87547===../../images/trip_jinja_nile.jpg">
+              <div class="flex items-end justify-between gap-3 pt-1">
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Jinja Nile Day Trip</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Round-trip van from Kampala, Source of the Nile boat stop, and riverside lunch.</p>
+                </div>
+                <button type="button" data-prefill-event="Jinja Nile Day Trip" aria-label="Inquire for Jinja Nile Day Trip" class="w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface flex items-center justify-center shrink-0 hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Card 2: Mabira & Griffin Falls -->
+            <article data-item-category="trip" class="shrink-0 w-72 snap-start self-stretch bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-4 flex flex-col justify-between gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLEXYHm4BtTqbcQPmGmFcRJ0RxPniMwshzbSGI3EcGevAAebsQMXzR36LQmaZoigR4VPrG2QSnfkfavoZGFDeC_GullIk-VV1fmbqjs5hKPDdRhJujnvk63P9sjoUDz3GV8ezx4sR9qGaD1ZSLnoAYhC9pjZuUje9lmkXljCRTwLB5aCZj8yD6pgLY-JGwZVnTWZZhdOAkL0WA890JST0Tabj_RTfTmI3rSbFffDhwWt7auW_NenUqFMON" alt="Forest trail and waterfall in Mabira Forest Uganda" class="w-full aspect-[16/10] object-cover rounded-lg" data-stitch-original-src="3c57bdb331f21626===../../images/trip_mabira_falls.jpg">
+              <div class="flex items-end justify-between gap-3 pt-1">
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Mabira &amp; Griffin Falls</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Guided forest walk, optional zip-lining, and a relaxed roadside roast.</p>
+                </div>
+                <button type="button" data-prefill-event="Mabira &amp; Griffin Falls" aria-label="Inquire for Mabira &amp; Griffin Falls" class="w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface flex items-center justify-center shrink-0 hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Card 3: 5-Aside & Sunset Chill -->
+            <article data-item-category="hangout" class="shrink-0 w-72 snap-start self-stretch bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-4 flex flex-col justify-between gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOEH-Er98DNopS7IA6RGEvRPzR2Gh34TeV17x45wC_9Xaw1wrNEJWDMirO04YSxdEI7a6DziDawAMPeB2aXnyo9wYtuO6-4VOW_9ZV1kQ5KPlrQ046tvijlW_2EVC1muU2MQeF0FAj-itwRlAlfQ7_NoqbElE9HWkSfIpa9TDKnqZwSZkarHyUWw_sHtxRFhZii0gO_K6ZNsFSl3_C20Obad-zOiX-K51IuhdlongmosNO_9Wy8XorkxYK" alt="Friendly outdoor football match near Lake Victoria in Entebbe" class="w-full aspect-[16/10] object-cover rounded-lg" data-stitch-original-src="2e97f2de17f25b90===../../images/trip_entebbe_match.jpg">
+              <div class="flex items-end justify-between gap-3 pt-1">
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">5-Aside &amp; Sunset Chill</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Friendly 5-aside football kickabout followed by drinks and music by the lake.</p>
+                </div>
+                <button type="button" data-prefill-event="5-Aside &amp; Sunset Chill" aria-label="Inquire for 5-Aside &amp; Sunset Chill" class="w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface flex items-center justify-center shrink-0 hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Card 4: Lake Mburo Weekend Escape -->
+            <article data-item-category="trip" class="shrink-0 w-72 snap-start self-stretch bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-4 flex flex-col justify-between gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4RJFUgJV8dJN8GxmVuCksvBAKJjeouWS_C2Yh2w5IRhqopDPvO-dSVeB85QMXwqVYf7t1gZIIit4LVP7jcxPTOFXAGTMuyJ_xUBuFrGCPZzlURzptkHuqE3XvpZ6_-giK2DFsnXPcPmdOdTyc2Dp02Vv8EHHDXSEmB929zcXuvxQHkFuVh_IgaAmJS9i1ahmXUJbqOMUGZ9ECCBiNbkevy_fWJi41SMVhJTbWPXnwEZZEnSyQEgzLUw" alt="Safari Land Cruiser on a savannah track in Lake Mburo National Park" class="w-full aspect-[16/10] object-cover rounded-lg" data-stitch-original-src="896a852628abb4c0===../../images/trip_lake_mburo.jpg">
+              <div class="flex items-end justify-between gap-3 pt-1">
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Lake Mburo Escape</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Two-day safari van run with game drive, campfire dinner, and boat safari.</p>
+                </div>
+                <button type="button" data-prefill-event="Lake Mburo Weekend Escape" aria-label="Inquire for Lake Mburo Weekend Escape" class="w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface flex items-center justify-center shrink-0 hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Card 5: Sipi Falls Day Hike -->
+            <article data-item-category="trip" class="shrink-0 w-72 snap-start self-stretch bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-4 flex flex-col justify-between gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBR9TnnqR633CyZc3npG-bHMTJ7YVZtPDGKhQXsJME5gwwJzsPLWzSLuHXY__GD4Se6zyw50fUwVQ8fZmkHopq1ihz5ILNjR1CPDrqrrGvEmjT5wEaz0SVviZVCWnyVKkUgEJ3YzisfveRPbUnfDXBrInkvWHvTsZnHv7SuazXTQeRDVGW0yHHJBhew4uwTz6EmzvSsI-q-Jc3yStoI-lOC4VDhj8cqgnuAIekEZ9K1iczhvULZO4Aq4A" alt="Sipi Falls cascading down green cliffs in eastern Uganda" class="w-full aspect-[16/10] object-cover rounded-lg" data-stitch-original-src="c11b540964539a1a===../../images/trip_sipi_falls.jpg">
+              <div class="flex items-end justify-between gap-3 pt-1">
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Sipi Falls Day Hike</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Waterfall ridge hike, local coffee tour, and scenic highland views.</p>
+                </div>
+                <button type="button" data-prefill-event="Jinja Nile Day Trip" aria-label="Inquire for Sipi Falls Day Hike" class="w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface flex items-center justify-center shrink-0 hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Card 6: Kampala Sunday Games & Grill -->
+            <article data-item-category="hangout" class="shrink-0 w-72 snap-start self-stretch bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-4 flex flex-col justify-between gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAySYVGboRffKUaIy36DiyyT7ebqMPBEss5gPGV8kgmZFFO4za8pVc24SpJiAAfPeVA539NPw4K4jkZBehHJCJHgFAB-ZTGa-mUfoScpoXjHWaSAk8Gn03TGU0tVTKZskKaVHNxxFKVqsguJE6NQUvK6_qmRBH7_Oqtdqa_AyGgAIOmcbSo6FtbwGHuvN-AJqfSiqpcyqWk3VmiF1Ezci1ZnoxEcNFm3aqGcs9ibALy8N561GfE9QiJGIgF1g" alt="Friends playing board games and sharing food on a Kampala garden lawn" class="w-full aspect-[16/10] object-cover rounded-lg" data-stitch-original-src="4572aaa8317a386a===../../images/trip_kampala_games.jpg">
+              <div class="flex items-end justify-between gap-3 pt-1">
+                <div class="flex flex-col gap-1">
+                  <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kampala Sunday Games</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">Afternoon board games, grilled platters, and easygoing music in Kololo.</p>
+                </div>
+                <button type="button" data-prefill-event="5-Aside &amp; Sunset Chill" aria-label="Inquire for Kampala Sunday Games" class="w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface flex items-center justify-center shrink-0 hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Inquiry Bar -->
+      <section id="quick-inquiry" class="bg-light-surface-container-low">
+        <div class="max-w-6xl mx-auto px-4 py-10 flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Hold Your Spot</span>
+            <h2 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">
+              Send a quick spot inquiry
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              No online payment needed. Pick an event or trip, share your WhatsApp number, and we will confirm seats and pickup details directly.
+            </p>
+            <div class="pt-1 font-mono text-mono-sm text-light-on-surface tabular-nums">
+              0744 223 167 / 0748 487 979 · @wefoundurhappinesstravel
+            </div>
+          </div>
+
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5">
+            <form id="events-inquiry-form" class="flex flex-col gap-4" novalidate>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Full Name</span>
+                <input id="ev-name" type="text" required placeholder="e.g. Brian Kato" class="w-full bg-light-surface text-light-on-surface placeholder:text-light-outline border border-light-outline-variant rounded px-4 py-3 font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Phone / WhatsApp</span>
+                <input id="ev-phone" type="tel" required inputmode="tel" placeholder="0744 223 167" class="w-full bg-light-surface text-light-on-surface placeholder:text-light-outline border border-light-outline-variant rounded px-4 py-3 font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Event or Trip</span>
+                <select id="ev-select" class="w-full bg-light-surface text-light-on-surface border border-light-outline-variant rounded px-4 py-3 font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                  <option value="Boxing Day Bonanza">Boxing Day Bonanza</option>
+                  <option value="Mada Madness">Mada Madness</option>
+                  <option value="Jinja Nile Day Trip">Jinja Nile Day Trip</option>
+                  <option value="Mabira &amp; Griffin Falls">Mabira &amp; Griffin Falls</option>
+                  <option value="5-Aside &amp; Sunset Chill">5-Aside &amp; Sunset Chill</option>
+                  <option value="Lake Mburo Weekend Escape">Lake Mburo Weekend Escape</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-1.5">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Number of People</span>
+                <input id="ev-people" type="number" min="1" max="100" value="2" class="w-full bg-light-surface text-light-on-surface border border-light-outline-variant rounded px-4 py-3 font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </label>
+              <div id="ev-error" class="hidden bg-light-error-container text-light-on-error-container px-4 py-3 rounded font-body text-body-sm" role="alert">
+                Please enter your name and phone or WhatsApp number.
+              </div>
+              <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-6 py-3 rounded font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Send Inquiry</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </form>
+
+            <div id="ev-confirmation" class="hidden flex-col gap-4 py-2" role="status" aria-live="polite">
+              <div class="flex items-center gap-3 text-light-primary">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">check_circle</span>
+                <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Inquiry received</h3>
+              </div>
+              <p id="ev-summary" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"></p>
+              <button id="ev-reset" type="button" class="w-full inline-flex items-center justify-center border border-light-outline text-light-on-surface px-4 py-2.5 rounded font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Send another inquiry</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Clean Footer (Shared Shell) -->
+    <footer class="bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="font-headline text-title-lg text-light-primary" data-design-text-token="title-lg">Iconic Safaris Tours &amp; Travel</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Short trips, hangouts, friendly matches &amp; seasonal events in Uganda</span>
+        </div>
+
+        <div class="flex flex-col gap-1 font-mono text-mono-sm text-light-on-surface-variant pt-3 border-t border-light-outline-variant">
+          <span data-design-text-token="mono-sm">0744 223 167 / 0748 487 979</span>
+          <span data-design-text-token="mono-sm">@wefoundurhappinesstravel</span>
+        </div>
+
+        <div class="font-body text-body-sm text-light-on-surface-variant pt-1">
+          <span class="inline-block border border-light-outline-variant rounded px-2.5 py-1" data-design-text-token="body-sm">Prototype Concept</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var menuIcon = document.getElementById('mobile-menu-icon');
+      var navDrawer = document.getElementById('mobile-nav-drawer');
+
+      if (menuBtn && navDrawer) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = navDrawer.classList.contains('hidden');
+          if (isHidden) {
+            navDrawer.classList.remove('hidden');
+            navDrawer.classList.add('flex');
+            menuBtn.setAttribute('aria-expanded', 'true');
+            if (menuIcon) menuIcon.textContent = 'close';
+          } else {
+            navDrawer.classList.add('hidden');
+            navDrawer.classList.remove('flex');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            if (menuIcon) menuIcon.textContent = 'menu';
+          }
+        });
+
+        var navLinks = document.querySelectorAll('.mobile-nav-link');
+        for (var m = 0; m < navLinks.length; m++) {
+          navLinks[m].addEventListener('click', function () {
+            navDrawer.classList.add('hidden');
+            navDrawer.classList.remove('flex');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            if (menuIcon) menuIcon.textContent = 'menu';
+          });
+        }
+      }
+
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var featuredSection = document.getElementById('featured-events');
+      var tripCards = document.querySelectorAll('#upcoming-trips article[data-item-category]');
+      var upcomingSection = document.getElementById('upcoming-trips');
+
+      for (var i = 0; i < filterBtns.length; i++) {
+        filterBtns[i].addEventListener('click', function () {
+          var filter = this.getAttribute('data-filter');
+          for (var j = 0; j < filterBtns.length; j++) {
+            var active = filterBtns[j] === this;
+            filterBtns[j].setAttribute('aria-pressed', active ? 'true' : 'false');
+            filterBtns[j].className = active
+              ? 'filter-btn bg-light-primary text-light-on-primary px-3.5 py-2 rounded font-label text-label-lg transition-colors duration-state-change'
+              : 'filter-btn bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-3.5 py-2 rounded font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change';
+          }
+
+          if (featuredSection) {
+            featuredSection.classList.toggle('hidden', filter !== 'all' && filter !== 'event');
+          }
+
+          var visibleCount = 0;
+          for (var k = 0; k < tripCards.length; k++) {
+            var cat = tripCards[k].getAttribute('data-item-category');
+            var show = filter === 'all' || cat === filter;
+            tripCards[k].classList.toggle('hidden', !show);
+            if (show) visibleCount++;
+          }
+          if (upcomingSection) {
+            upcomingSection.classList.toggle('hidden', visibleCount === 0);
+          }
+        });
+      }
+
+      var select = document.getElementById('ev-select');
+      var nameInput = document.getElementById('ev-name');
+      var phoneInput = document.getElementById('ev-phone');
+      var peopleInput = document.getElementById('ev-people');
+      var form = document.getElementById('events-inquiry-form');
+      var errorBox = document.getElementById('ev-error');
+      var confirmBox = document.getElementById('ev-confirmation');
+      var summary = document.getElementById('ev-summary');
+      var resetBtn = document.getElementById('ev-reset');
+
+      var triggers = document.querySelectorAll('[data-prefill-event]');
+      for (var t = 0; t < triggers.length; t++) {
+        triggers[t].addEventListener('click', function () {
+          var val = this.getAttribute('data-prefill-event');
+          if (select && val) select.value = val;
+          if (confirmBox && !confirmBox.classList.contains('hidden')) {
+            confirmBox.classList.add('hidden');
+            confirmBox.classList.remove('flex');
+            form.classList.remove('hidden');
+          }
+          var target = document.getElementById('quick-inquiry');
+          if (target) target.scrollIntoView({ behavior: 'smooth' });
+          if (nameInput) setTimeout(function () { nameInput.focus(); }, 250);
+        });
+      }
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var n = nameInput ? nameInput.value.trim() : '';
+          var p = phoneInput ? phoneInput.value.trim() : '';
+          var ev = select ? select.value : '';
+          var ppl = peopleInput ? peopleInput.value : '1';
+          if (!n || !p) {
+            if (errorBox) errorBox.classList.remove('hidden');
+            return;
+          }
+          if (errorBox) errorBox.classList.add('hidden');
+          if (summary) {
+            summary.textContent = 'Thanks, ' + n + '. We have your inquiry for ' + ev + ' (' + ppl + (ppl === '1' ? ' person' : ' people') + ') and will message you on ' + p + '.';
+          }
+          form.classList.add('hidden');
+          if (confirmBox) {
+            confirmBox.classList.remove('hidden');
+            confirmBox.classList.add('flex');
+          }
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          if (form) form.reset();
+          if (confirmBox) {
+            confirmBox.classList.add('hidden');
+            confirmBox.classList.remove('flex');
+          }
+          if (form) form.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
